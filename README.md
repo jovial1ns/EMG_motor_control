@@ -44,8 +44,8 @@
 
 ## 파일
 
-- `pdf/` — 프로젝트 상세 문서 (IEEE 논문 형식 PDF)
-- `*.vi` — LabVIEW 소스 (실행에는 LabVIEW 환경 필요)
+- `EMG_Final project.pdf` — 프로젝트 상세 문서 (IEEE 논문 형식)
+- `EMG_Final project.vi` — LabVIEW 소스 (실행에는 LabVIEW 환경 필요)
 
 ## 배운 점
 
